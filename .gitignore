@@ -1,0 +1,11 @@
+pa4/
+model_full_fine_tuning/
+model_only_final_layer/
+model_lora/
+model_*/
+.cache/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
